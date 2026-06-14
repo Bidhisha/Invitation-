@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>You're Invited — SFASA</title>
+  <meta name="description" content="An invitation from the Sikkim Finance and Accounts Service Association." />
+
+  <!-- Fonts: Cinzel for ceremonial display caps, Cormorant Garamond for script accents -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <div class="stage" id="stage">
+
+    <!-- Ambient background: night sky, drifting embers, Himalayan skyline -->
+    <div class="sky" aria-hidden="true">
+      <div class="embers" id="embers"></div>
+      <svg class="skyline" viewBox="0 0 1440 360" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path class="skyline__far" d="M0,300 L120,210 L260,280 L420,150 L560,260 L760,120 L940,250 L1100,170 L1260,260 L1440,200 L1440,360 L0,360 Z"/>
+        <path class="skyline__near" d="M0,340 L100,290 L220,330 L380,250 L520,320 L700,230 L820,310 L1000,260 L1180,330 L1320,270 L1440,320 L1440,360 L0,360 Z"/>
+        <!-- Stupa silhouette, echoing the invitation's motif -->
+        <g class="skyline__stupa" transform="translate(1140,205)">
+          <rect x="-6" y="36" width="12" height="40"/>
+          <path d="M-26,36 L26,36 L18,20 L-18,20 Z"/>
+          <ellipse cx="0" cy="14" rx="20" ry="8"/>
+          <rect x="-10" y="-10" width="20" height="24"/>
+          <path d="M-13,-10 L13,-10 L0,-32 Z"/>
+          <line x1="0" y1="-32" x2="0" y2="-46"/>
+          <circle cx="0" cy="-48" r="3"/>
+        </g>
+      </svg>
+    </div>
+
+    <!-- SCENE 1: Gift box -->
+    <section class="scene scene--gift" id="giftScene" aria-label="Open your invitation">
+      <p class="eyebrow" id="eyebrow"></p>
+
+      <div class="gift" id="gift" role="button" tabindex="0"
+           aria-label="Open your invitation">
+        <div class="gift__shadow"></div>
+        <div class="gift__glow"></div>
+
+        <div class="gift__box">
+          <div class="gift__lid">
+            <div class="gift__lid-face"></div>
+            <div class="gift__ribbon-top"></div>
+            <div class="gift__bow">
+              <span class="gift__bow-loop gift__bow-loop--left"></span>
+              <span class="gift__bow-loop gift__bow-loop--right"></span>
+              <span class="gift__bow-knot"></span>
+              <span class="gift__bow-tail gift__bow-tail--left"></span>
+              <span class="gift__bow-tail gift__bow-tail--right"></span>
+            </div>
+          </div>
+          <div class="gift__base">
+            <div class="gift__ribbon-vertical"></div>
+            <div class="gift__ribbon-horizontal"></div>
+            <div class="gift__inner-glow"></div>
+          </div>
+        </div>
+
+        <p class="gift__cta" id="ctaText"></p>
+      </div>
+
+      <div class="sparkle-field" id="sparkleField" aria-hidden="true"></div>
+    </section>
+
+    <!-- SCENE 2: Scroll with invitation -->
+    <section class="scene scene--scroll" id="scrollScene" aria-label="Your invitation" aria-hidden="true">
+      <div class="scroll" id="scroll">
+
+        <button class="scroll__close" id="closeBtn" aria-label="Close invitation">
+          <span aria-hidden="true">&times;</span>
+        </button>
+
+        <div class="scroll__frame">
+          <div class="scroll__corner scroll__corner--tl" aria-hidden="true"></div>
+          <div class="scroll__corner scroll__corner--tr" aria-hidden="true"></div>
+          <div class="scroll__corner scroll__corner--bl" aria-hidden="true"></div>
+          <div class="scroll__corner scroll__corner--br" aria-hidden="true"></div>
+
+          <img class="scroll__image" id="invitationImage" alt="Invitation" />
+
+          <div class="scroll__cover scroll__cover--top">
+            <div class="scroll__rod scroll__rod--top">
+              <span class="scroll__rod-cap scroll__rod-cap--left"></span>
+              <span class="scroll__rod-cap scroll__rod-cap--right"></span>
+            </div>
+          </div>
+          <div class="scroll__cover scroll__cover--bottom">
+            <div class="scroll__rod scroll__rod--bottom">
+              <span class="scroll__rod-cap scroll__rod-cap--left"></span>
+              <span class="scroll__rod-cap scroll__rod-cap--right"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <audio id="bgMusic" loop preload="none"></audio>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
